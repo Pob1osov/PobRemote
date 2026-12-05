@@ -97,3 +97,12 @@ Thumbs.db
 
 # ---- 本地密钥（绝不入库） ----
 /_secrets/
+
+# ---- 第三方插件（fanqi 的 dsh-craft-anything，MIT，来自 github.com/Fanqi89） ----
+/plugins/
+
+# ---- Strawberry Perl 自带模块（构建工具链，可重装） ----
+/_native/perl5lib/
+
+# ---- 原生二进制（由 _native/pobr_stream 源码构建；libcrossdesk_android.so 来自 CrossDesk 发行包） ----
+PobRemote_M/android/app/src/main/jniLibs/

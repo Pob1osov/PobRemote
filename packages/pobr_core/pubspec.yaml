@@ -1,0 +1,16 @@
+name: pobr_core
+description: Shared core for PobR (pairing, host API, models, storage).
+version: 0.0.111
+publish_to: 'none'
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  pointycastle: ^4.0.0
+  basic_utils: ^5.8.2
+  crypto: ^3.0.8
+
+dev_dependencies:
+  lints: ^5.1.1
+  test: ^1.25.0

@@ -1,0 +1,10 @@
+name: pobr_sunshine
+description: Sunshine（被控端）网页控制台 HTTP API 的 Dart 封装：全量配置、应用列表、配对与已配对客户端管理。
+version: 0.0.111
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.25.0

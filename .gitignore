@@ -1,0 +1,99 @@
+# ============================================================================
+# E:\POBR —— 只纳入源码、文档与构建脚本；工具链、依赖缓存、构建产物、
+# 取证材料与安装包一律不入库。
+# ============================================================================
+
+# ---- 工具链与 SDK（可重新下载） ----
+/flutter/
+/flutter-ohos/
+/jdk21/
+/AndroidSdk/
+/DevEco/
+/VS2022/
+/VMs/
+/iso/
+/_downloads/
+/craft-anything/
+/ios-builder/
+/.pub-cache/
+/.pub-cache-ohos/
+
+# ---- 上游参考与解包取证（只读参考，不入库） ----
+/_ref/
+/_src/
+/_tools/
+/AgentFiles/
+/_e2e/
+/_shots/
+/.tmp_crop/
+
+# ---- 其它验证工程 ----
+/test_flutter/
+/ohos_glass_test/
+/ios_test/
+
+# ---- 原生依赖与第三方二进制（可重新下载，体积 800MB+） ----
+/_native/ffmpeg/
+/_native/ffmpeg_dl/
+/_native/ffmpeg_src/
+/_native/_dl/
+/_native/deps/
+/_native/openssl_raw/
+/_native/sunshine_test/
+/_native/sunshine_official/
+/_native/sunshine_official.zip
+/_native/tools/
+# 本工程自己的原生串流库源码要入库，但构建目录与产物不入库
+/_native/pobr_stream/build/
+/_native/pobr_stream/build-win/
+/_native/pobr_stream/build-android/
+/_native/pobr_stream/build-test/
+
+# ---- Flutter / Dart 构建产物与缓存 ----
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/pubspec.lock
+**/.pub/
+
+# ---- Gradle / Android ----
+**/.gradle/
+**/android/.gradle/
+**/android/local.properties
+**/android/.cxx/
+**/android/app/.cxx/
+**/android/app/build/
+**/android/build/
+**/android/key.properties
+**/*.jks
+**/*.keystore
+
+# ---- CMake ----
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+
+# ---- IDE ----
+**/.idea/
+**/.vscode/
+**/*.iml
+**/.project
+**/.classpath
+**/.settings/
+
+# ---- 安装包归档（单独放在 _releases，不进 git） ----
+/_releases/
+
+# ---- 临时与日志 ----
+*.log
+*.tmp
+.tmp_*
+*.bak
+~$*
+Thumbs.db
+.DS_Store
+
+# ---- 本地密钥（绝不入库） ----
+/_secrets/

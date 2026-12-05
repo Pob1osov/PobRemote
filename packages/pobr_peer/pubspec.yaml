@@ -1,0 +1,13 @@
+name: pobr_peer
+description: "PobR 对等服务：文件传输、终端、UPnP 端口映射。运行时零第三方依赖，只用 Dart SDK。"
+version: 0.0.111
+publish_to: 'none'
+
+environment:
+  sdk: ^3.6.0
+
+# 运行时故意不依赖任何第三方包：只使用 dart:io / dart:convert / dart:typed_data /
+# dart:async / dart:math。新增运行时依赖会破坏“双端零依赖”的交付约束。
+dev_dependencies:
+  lints: ^5.1.1
+  test: ^1.25.0

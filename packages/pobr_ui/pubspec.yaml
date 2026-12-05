@@ -1,0 +1,29 @@
+name: pobr_ui
+description: "PobR 共享设计系统与界面（Alpha v0.0.115）"
+version: 0.0.115
+publish_to: "none"
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+  pobr_sunshine:
+    path: ../pobr_sunshine
+  pobr_peer:
+    path: ../pobr_peer
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: false
+  assets:
+    - assets/phone.png
+    # UU 远程 v4.49.0 APK 原版贴图（已剔除网易服务器/会员/支付相关）。
+    - assets/uu/
